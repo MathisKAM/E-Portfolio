@@ -1,0 +1,42 @@
+Beyond the Horizon — Crédits / Credits
+
+Animated Floating Astronaut in Space Suit Loop
+LasquetiSpice — https://sketchfab.com/LasquetiSpice
+https://sketchfab.com/3d-models/animated-floating-astronaut-in-space-suit-loop-e2c4b146e58141e4b87917456a9970b1
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Adaptation web / Web adaptation: PBR, textures réencodées / recompressed textures, Meshopt, original skeletal animation. Les trois vues fixes sont des rendus de cette scène. The stills are renders of this scene.
+
+Studio Small 04
+Greg Zaal / Poly Haven — https://polyhaven.com/a/studio_small_04
+CC0 — https://polyhaven.com/license
+Reflets et éclairage de studio, EXR réduit à 1K. Studio reflections and lighting, resized to 1K.
+
+Earth with Clouds
+NASA Visualization Technology Applications and Development (VTAD) — https://science.nasa.gov/resource/earth-with-clouds-3d-model/
+NASA Images and Media Usage Guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+La couverture d’Astre Launch utilise un rendu original du modèle. The Astre Launch cover uses an original render of the model.
+
+Sunrise from the Station — ISS070-E-1178
+NASA / ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit, Johnson Space Center.
+https://science.nasa.gov/earth/earth-observatory/sunrise-from-the-station-152259/
+NASA Images and Media Usage Guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Photographie recadrée et encodée en WebP pour le contact. Cropped and encoded as WebP for the closing scene.
+
+Isolation thermique / Thermal insulation
+Illustration originale de matériau composite rendue dans Blender pour ce portfolio. Original conceptual illustration rendered in Blender.
+
+Natural Earth · 1:110m Physical Vectors, Land
+https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/
+Domaine public / Public domain — https://www.naturalearthdata.com/about/terms-of-use/
+Carte de mobilité redessinée, avec des itinéraires de mobilité envisagés. Adapted map with prospective exchange destinations.
+Carte régionale du Luxembourg / Luxembourg regional map: Natural Earth 1:50m Admin 0 Countries, public domain.
+https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/
+
+Bricolage Grotesque — The Bricolage Grotesque Project Authors
+Instrument Serif Italic — The Instrument Serif Project Authors
+SIL Open Font License 1.1 — notices fournies dans le pied de page / notices included in the footer.
+https://github.com/ateliertriay/bricolage
+https://github.com/Instrument/instrument-serif
+
+Le portrait, les CV, le dossier TIPE et le logo ASTRE proviennent des fichiers fournis par Mathis KAM. Le logo identifie l’association. Les droits de ces éléments restent à leurs titulaires.
+The portrait, CVs, research report and ASTRE logo were supplied by Mathis KAM. The logo identifies the association. Rights remain with their respective holders.
