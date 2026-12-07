@@ -1,0 +1,50 @@
+Mathis KAM · Portfolio — Crédits / Credits
+
+Animated Floating Astronaut in Space Suit Loop
+LasquetiSpice — https://sketchfab.com/LasquetiSpice
+https://sketchfab.com/3d-models/animated-floating-astronaut-in-space-suit-loop-e2c4b146e58141e4b87917456a9970b1
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Adaptation web / Web adaptation: PBR, textures réencodées / recompressed textures, Meshopt, original skeletal animation.
+
+Studio Small 04
+Greg Zaal / Poly Haven — https://polyhaven.com/a/studio_small_04
+CC0 — https://polyhaven.com/license
+Reflets et éclairage IBL de studio partagés (EXR 1K). Shared 1K EXR studio reflections and lighting.
+
+Earth with Clouds
+NASA Visualization Technology Applications and Development (VTAD)
+https://science.nasa.gov/resource/earth-with-clouds-3d-model/
+NASA Images and Media Usage Guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Géométrie terrestre subdivisée pour la séquence orbitale finale. Subdivided Earth sphere for the closing orbital scene.
+
+Sunrise from the Station — ISS070-E-1178
+NASA / ISS Crew Earth Observations Facility and Earth Science and Remote Sensing Unit, Johnson Space Center.
+https://science.nasa.gov/earth/earth-observatory/sunrise-from-the-station-152259/
+NASA Images and Media Usage Guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Photographies documentaires / Campus & City Photography (Wikimedia Commons — CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+- Entrée INP-ENSEEIHT, Toulouse : Photo MathieuMD (adaptation WebP).
+- Lycée Henri Loritz (bâtiment Lobau), Nancy : Photo Austriz (adaptation WebP).
+- Plateau du Kirchberg, Luxembourg : Photo Geugeor (adaptation WebP).
+
+Maquettes et illustrations 3D symboliques / Symbolic 3D Miniatures & Dioramas
+Modèles 3D adaptés (éclairage, matériaux PBR, mise en scène et optimisation des textures) utilisés exclusivement à titre d'évocation visuelle et symbolique / Adapted 3D models used strictly as symbolic visual illustrations:
+- Isometric Park Environment, Renewable / Alternative Energy Low Poly, Cessna 172SP (Sketchfab contributors — CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+- Street Light, Satellite Dish, Radial Turbocharger, Model Hobby Rocket, Communications Satellite (PBR 3D assets, adapted for open-canvas real-time WebGL staging).
+
+Isolation thermique / Thermal insulation
+Illustration originale de matériau composite rendue dans Blender pour ce portfolio. Original conceptual illustration rendered in Blender.
+
+Natural Earth · 1:110m Physical Vectors & 1:50m Admin 0 Countries
+https://www.naturalearthdata.com/about/terms-of-use/
+Domaine public / Public domain — Cartes de mobilité internationale et régionale du Luxembourg.
+
+Bricolage Grotesque — The Bricolage Grotesque Project Authors
+Instrument Serif Italic — The Instrument Serif Project Authors
+SIL Open Font License 1.1 — notices fournies dans le pied de page / notices included in the footer.
+https://github.com/ateliertriay/bricolage
+https://github.com/Instrument/instrument-serif
+
+Le portrait, les CV, le rapport TIPE et le logo ASTRE proviennent des fichiers fournis par Mathis KAM. Le logo identifie l’association ASTRE. Les droits de ces éléments restent à leurs titulaires.
+The portrait, CVs, research report and ASTRE logo were supplied by Mathis KAM. The logo identifies the ASTRE student association. Rights remain with their respective holders.
